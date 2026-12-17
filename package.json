@@ -1,0 +1,10 @@
+{
+  "name": "color-standard-hub",
+  "private": true,
+  "version": "2.3.0",
+  "description": "Internal Color Standard Query Workbench (sanitized open-source showcase)",
+  "scripts": {
+    "build": "python3 scripts/build_platform.py",
+    "server": "node server/server.js"
+  }
+}

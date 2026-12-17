@@ -1,0 +1,49 @@
+{
+ "hb": "CS-A03",
+ "nameZh": "棕色",
+ "nameEn": "Brown",
+ "family": "Brown",
+ "tier": "A",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": {
+   "system": "RAL",
+   "code": "8017",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-11-27"
+  },
+  "coated": {
+   "system": "PMC",
+   "code": "4625",
+   "status": "candidate",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference"
+  },
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "18-1148",
+   "status": "candidate",
+   "alt": [
+    "19-0809"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (17%)；Furniture > Outdoor Furniture (13%)；Home & Garden > Lawn & Garden (11%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#44322D",
+ "hexNote": "",
+ "webHex": "#44322D",
+ "webHexSource": "RAL 8017 · RAL Digital sRGB"
+}

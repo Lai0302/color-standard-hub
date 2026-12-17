@@ -1,0 +1,35 @@
+{
+ "hb": "CS-B28",
+ "nameZh": "深蓝色",
+ "nameEn": "Dark Blue",
+ "family": "Blue",
+ "tier": "B",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": null,
+  "coated": {
+   "system": "PMC",
+   "code": "7686",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-12-14"
+  },
+  "uncoated": null,
+  "textile": null
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (61%)；Furniture > Beds & Accessories (16%)；Sporting Goods > Outdoor Recreation (7%)",
+ "note": "",
+ "createdAt": "2026-11-26T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#1D4F91",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#1D4F91",
+ "webHexSource": "PANTONE 7686 C · Pantone Connect sRGB"
+}

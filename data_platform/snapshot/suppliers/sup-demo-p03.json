@@ -1,0 +1,67 @@
+{
+  "code": "SUP-P03",
+  "name": "示范塑胶注塑供应商 / Demo Plastic Supplier",
+  "demo": true,
+  "source": "demo_seed",
+  "surveyStatus": "replied_codes",
+  "buyer": "采购对接 C / Buyer C",
+  "categories": [
+    "注塑件 / Molded Plastic"
+  ],
+  "contact": "Demo Contact C",
+  "note": "脱敏演示数据：展示塑胶/哑光件色卡映射结构。",
+  "items": [
+    {
+      "id": "demo-plastic-cs-anthracite",
+      "source": "demo_seed",
+      "masterId": "cs-anthracite",
+      "hb": "CS-A06",
+      "nameZh": "煤灰色",
+      "nameEn": "Anthracite",
+      "type": "plastic",
+      "system": "RAL",
+      "code": "7016",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-plastic-cs-beige",
+      "source": "demo_seed",
+      "masterId": "cs-beige",
+      "hb": "CS-A15",
+      "nameZh": "米色",
+      "nameEn": "Beige",
+      "type": "plastic",
+      "system": "RAL",
+      "code": "1015",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-plastic-cs-brown",
+      "source": "demo_seed",
+      "masterId": "cs-brown",
+      "hb": "CS-A03",
+      "nameZh": "棕色",
+      "nameEn": "Brown",
+      "type": "plastic",
+      "system": "RAL",
+      "code": "8017",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-plastic-cs-green",
+      "source": "demo_seed",
+      "masterId": "cs-green",
+      "hb": "CS-A10",
+      "nameZh": "绿色",
+      "nameEn": "Green",
+      "type": "plastic",
+      "system": "RAL",
+      "code": "6005",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    }
+  ]
+}

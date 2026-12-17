@@ -1,0 +1,35 @@
+{
+ "hb": "CS-A11",
+ "nameZh": "灰褐色",
+ "nameEn": "Taupe",
+ "family": "Brown",
+ "tier": "A",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": null,
+  "coated": null,
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "16-0906",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-12-14"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (39%)；Home & Garden > Linens & Bedding (25%)；Home & Garden > Lawn & Garden (11%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#AD9F93",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#AD9F93",
+ "webHexSource": "16-0906 TCX · Pantone FHI sRGB"
+}

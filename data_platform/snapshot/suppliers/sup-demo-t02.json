@@ -1,0 +1,93 @@
+{
+  "code": "SUP-T02",
+  "name": "示范纺织印染供应商 / Demo Textile Mill",
+  "demo": true,
+  "source": "demo_seed",
+  "surveyStatus": "replied_codes",
+  "buyer": "采购对接 B / Buyer B",
+  "categories": [
+    "纯色织物 / Solid Textile"
+  ],
+  "contact": "Demo Contact B",
+  "note": "脱敏演示数据：展示纺织品 Pantone TCX 色卡映射结构。",
+  "items": [
+    {
+      "id": "demo-textile-cs-anthracite",
+      "source": "demo_seed",
+      "masterId": "cs-anthracite",
+      "hb": "CS-A06",
+      "nameZh": "煤灰色",
+      "nameEn": "Anthracite",
+      "type": "textile",
+      "system": "TCX",
+      "code": "19-4007",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-textile-cs-army-green",
+      "source": "demo_seed",
+      "masterId": "cs-army-green",
+      "hb": "CS-B43",
+      "nameZh": "军绿色",
+      "nameEn": "Army Green",
+      "type": "textile",
+      "system": "TCX",
+      "code": "18-0523",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-textile-cs-beige",
+      "source": "demo_seed",
+      "masterId": "cs-beige",
+      "hb": "CS-A15",
+      "nameZh": "米色",
+      "nameEn": "Beige",
+      "type": "textile",
+      "system": "TCX",
+      "code": "13-1006",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-textile-cs-black",
+      "source": "demo_seed",
+      "masterId": "cs-black",
+      "hb": "CS-A01",
+      "nameZh": "黑色",
+      "nameEn": "Black",
+      "type": "textile",
+      "system": "TCX",
+      "code": "19-4005",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-textile-cs-blue",
+      "source": "demo_seed",
+      "masterId": "cs-blue",
+      "hb": "CS-A07",
+      "nameZh": "蓝色",
+      "nameEn": "Blue",
+      "type": "textile",
+      "system": "TCX",
+      "code": "19-4052",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-textile-cs-bordeaux-red",
+      "source": "demo_seed",
+      "masterId": "cs-bordeaux-red",
+      "hb": "CS-B48",
+      "nameZh": "波尔多红色",
+      "nameEn": "Bordeaux Red",
+      "type": "textile",
+      "system": "TCX",
+      "code": "19-1840",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    }
+  ]
+}

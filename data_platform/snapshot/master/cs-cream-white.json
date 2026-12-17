@@ -1,0 +1,34 @@
+{
+ "hb": "CS-B47",
+ "nameZh": "奶白色",
+ "nameEn": "Cream White",
+ "family": "Brown",
+ "tier": "B",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "candidate",
+ "refs": {
+  "hard": null,
+  "coated": null,
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "11-4803",
+   "status": "candidate",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Linens & Bedding (44%)；Furniture > Outdoor Furniture (27%)；Furniture > Chairs (8%)",
+ "note": "",
+ "createdAt": "2026-11-27T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#E0E4D9",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#E0E4D9",
+ "webHexSource": "11-4803 TCX · Pantone FHI sRGB"
+}

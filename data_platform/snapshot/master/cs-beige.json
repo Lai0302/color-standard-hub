@@ -1,0 +1,45 @@
+{
+ "hb": "CS-A15",
+ "nameZh": "米色",
+ "nameEn": "Beige",
+ "family": "Brown",
+ "tier": "A",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": {
+   "system": "RAL",
+   "code": "1015",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-11-27"
+  },
+  "coated": null,
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "13-1006",
+   "status": "candidate",
+   "alt": [
+    "12-1404",
+    "13-1011",
+    "16-1414"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (42%)；Home & Garden > Lawn & Garden (17%)；Home & Garden > Linens & Bedding (13%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#E6D2B5",
+ "hexNote": "",
+ "webHex": "#E6D2B5",
+ "webHexSource": "RAL 1015 · RAL Digital sRGB"
+}

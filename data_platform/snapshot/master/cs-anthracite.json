@@ -1,0 +1,42 @@
+{
+ "hb": "CS-A06",
+ "nameZh": "煤灰色",
+ "nameEn": "Anthracite",
+ "family": "Grey",
+ "tier": "A",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": {
+   "system": "RAL",
+   "code": "7016",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-11-27"
+  },
+  "coated": null,
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "19-4007",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-12-14"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (35%)；Home & Garden > Lawn & Garden (22%)；Home & Garden > Linens & Bedding (13%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#373F43",
+ "hexNote": "",
+ "webHex": "#373F43",
+ "webHexSource": "RAL 7016 · RAL Digital sRGB"
+}

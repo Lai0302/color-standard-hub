@@ -1,0 +1,35 @@
+{
+ "hb": "CS-B43",
+ "nameZh": "军绿色",
+ "nameEn": "Army Green",
+ "family": "Green",
+ "tier": "B",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": null,
+  "coated": null,
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "18-0523",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-12-14"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Linens & Bedding (30%)；Sporting Goods > Outdoor Recreation (29%)；Home & Garden > Decor (27%)",
+ "note": "",
+ "createdAt": "2026-11-26T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#5B5A41",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#5B5A41",
+ "webHexSource": "18-0523 TCX · Pantone FHI sRGB"
+}

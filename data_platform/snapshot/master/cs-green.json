@@ -1,0 +1,54 @@
+{
+ "hb": "CS-A10",
+ "nameZh": "绿色",
+ "nameEn": "Green",
+ "family": "Green",
+ "tier": "A",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": {
+   "system": "RAL",
+   "code": "6005",
+   "status": "confirmed",
+   "alt": [
+    "6004"
+   ],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-11-27"
+  },
+  "coated": {
+   "system": "PMC",
+   "code": "3272",
+   "status": "candidate",
+   "alt": [
+    "7730"
+   ],
+   "source": "标准色卡映射 / Standard Reference",
+   "note": "另有目录未收：2675:PANTONE 3374C"
+  },
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "16-0235",
+   "status": "candidate",
+   "alt": [
+    "19-0230"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (29%)；Home & Garden > Linens & Bedding (14%)；Hardware > Fencing & Barriers (12%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#114232",
+ "hexNote": "",
+ "webHex": "#114232",
+ "webHexSource": "RAL 6005 · RAL Digital sRGB"
+}

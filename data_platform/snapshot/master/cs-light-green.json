@@ -1,0 +1,42 @@
+{
+ "hb": "CS-B24",
+ "nameZh": "浅绿色",
+ "nameEn": "Light Green",
+ "family": "Green",
+ "tier": "B",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": {
+   "system": "RAL",
+   "code": "6019",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-11-27"
+  },
+  "coated": {
+   "system": "PMC",
+   "code": "5585",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-12-14"
+  },
+  "uncoated": null,
+  "textile": null
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (56%)；Furniture > Chairs (12%)；Home & Garden > Linens & Bedding (11%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#B7D9B1",
+ "hexNote": "",
+ "webHex": "#B7D9B1",
+ "webHexSource": "RAL 6019 · RAL Digital sRGB"
+}

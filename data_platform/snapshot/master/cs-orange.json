@@ -1,0 +1,44 @@
+{
+ "hb": "CS-B26",
+ "nameZh": "橙色",
+ "nameEn": "Orange",
+ "family": "Orange",
+ "tier": "B",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": null,
+  "coated": {
+   "system": "PMC",
+   "code": "165",
+   "status": "candidate",
+   "alt": [
+    "151"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  },
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "16-1448",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-12-14",
+   "note": "另有目录未收：1505:16-1458 TCX（Vibrant Orange）"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Lawn & Garden (28%)；Apparel & Accessories > Clothing (22%)；Hardware > Hardware Accessories (15%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#C86733",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#C86733",
+ "webHexSource": "16-1448 TCX · Pantone FHI sRGB"
+}

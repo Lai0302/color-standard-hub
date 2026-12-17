@@ -1,0 +1,41 @@
+{
+ "hb": "CS-B40",
+ "nameZh": "紫色",
+ "nameEn": "Purple",
+ "family": "Purple",
+ "tier": "B",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": null,
+  "coated": {
+   "system": "PMC",
+   "code": "522",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-12-14"
+  },
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "19-3336",
+   "status": "candidate",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Furniture > Chairs (29%)；Home & Garden > Decor (14%)；Furniture > Beds & Accessories (13%)",
+ "note": "",
+ "createdAt": "2026-11-26T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#BA9CC5",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#BA9CC5",
+ "webHexSource": "PANTONE 522 C · Pantone Connect sRGB"
+}

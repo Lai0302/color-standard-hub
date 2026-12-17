@@ -1,0 +1,43 @@
+{
+ "hb": "CS-A09",
+ "nameZh": "深灰色",
+ "nameEn": "Dark Grey",
+ "family": "Grey",
+ "tier": "A",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "candidate",
+ "refs": {
+  "hard": null,
+  "coated": {
+   "system": "PMC",
+   "code": "Cool Gray 10",
+   "status": "candidate",
+   "alt": [
+    "432"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  },
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "17-0000",
+   "status": "candidate",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "note": "另有目录未收：3175:PANTONE 16-3918 TCX"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (25%)；Home & Garden > Linens & Bedding (23%)；Furniture > Beds & Accessories (20%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#63666A",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#63666A",
+ "webHexSource": "PANTONE Cool Gray 10 C · Pantone Connect sRGB"
+}

@@ -1,0 +1,416 @@
+{
+ "version": "V1.0",
+ "note": "企业内部颜色标准 V1.0 检验标准，2027-01-01 起执行。素色粉末涂装色差基础值 ΔE00 1.0，与团体标准 T/CNFPIA 3047-2025 一致。",
+ "types": {
+  "metal": {
+   "label": "金属",
+   "en": "Metal",
+   "basis": "RAL CLASSIC K7（2019 版，213 色）",
+   "track": "hard",
+   "formula": "ΔE00",
+   "deBase": 1,
+   "light": [
+    "D65",
+    "TL84"
+   ],
+   "method": "D65 / 10° 分光测色仪测 ΔE00；标准光源箱 D65 + 第二光源目视比对母样",
+   "materials": [
+    [
+     "steel",
+     "铁 / 钢"
+    ],
+    [
+     "aluminium",
+     "铝"
+    ],
+    [
+     "stainless",
+     "不锈钢"
+    ]
+   ],
+   "processes": [
+    [
+     "powder",
+     "粉末喷涂",
+     0
+    ],
+    [
+     "stove",
+     "烤漆",
+     0
+    ],
+    [
+     "spray",
+     "喷漆",
+     0.2
+    ],
+    [
+     "metallicPaint",
+     "金属漆",
+     0.5
+    ],
+    [
+     "plating",
+     "电镀",
+     0.5
+    ],
+    [
+     "anodize",
+     "阳极氧化",
+     0.5
+    ]
+   ],
+   "finishes": [
+    [
+     "smooth",
+     "平面",
+     0
+    ],
+    [
+     "fineTexture",
+     "细砂纹",
+     0.2
+    ],
+    [
+     "texture",
+     "粗砂纹",
+     0.3
+    ],
+    [
+     "leather",
+     "皮纹",
+     0.3
+    ],
+    [
+     "frosted",
+     "磨砂",
+     0.2
+    ],
+    [
+     "brushed",
+     "拉丝",
+     0.3
+    ]
+   ],
+   "gloss": [
+    {
+     "k": "g90",
+     "gu": 90,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g70",
+     "gu": 70,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g50",
+     "gu": 50,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g30",
+     "gu": 30,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g15",
+     "gu": 15,
+     "tol": 3,
+     "add": 0.1
+    },
+    {
+     "k": "g5",
+     "gu": 5,
+     "tol": 2,
+     "add": 0.2
+    }
+   ],
+   "hasGloss": true,
+   "extras": [
+    [
+     "film",
+     "涂层膜厚 (μm)"
+    ],
+    [
+     "adhesion",
+     "附着力（划格法）"
+    ]
+   ],
+   "signed": {
+    "by": "QE Team",
+    "date": "2026-11-26"
+   }
+  },
+  "plastic": {
+   "label": "塑料",
+   "en": "Plastic",
+   "basis": "PANTONE Formula Guide 光面 C / 哑面 U（光泽 ≤ 15 GU 或磨砂用 U）",
+   "track": "coated",
+   "formula": "ΔE00",
+   "deBase": 1,
+   "light": [
+    "D65",
+    "TL84"
+   ],
+   "method": "D65 / 10° 分光测色仪测 ΔE00；与母样同纹理、同光泽面比对",
+   "materials": [
+    [
+     "pp",
+     "PP"
+    ],
+    [
+     "pe",
+     "PE"
+    ],
+    [
+     "peRattan",
+     "PE 藤条"
+    ],
+    [
+     "abs",
+     "ABS"
+    ],
+    [
+     "pvc",
+     "PVC"
+    ],
+    [
+     "pa",
+     "尼龙 PA"
+    ]
+   ],
+   "processes": [
+    [
+     "injection",
+     "注塑",
+     0
+    ],
+    [
+     "extrude",
+     "挤出",
+     0.2
+    ],
+    [
+     "blow",
+     "吹塑",
+     0.2
+    ],
+    [
+     "spray",
+     "喷涂",
+     0.2
+    ],
+    [
+     "plating",
+     "电镀",
+     0.5
+    ]
+   ],
+   "finishes": [
+    [
+     "smooth",
+     "光面",
+     0
+    ],
+    [
+     "fineTexture",
+     "细咬花",
+     0.2
+    ],
+    [
+     "texture",
+     "粗咬花",
+     0.3
+    ],
+    [
+     "leather",
+     "皮纹",
+     0.3
+    ],
+    [
+     "frosted",
+     "磨砂",
+     0.2
+    ]
+   ],
+   "gloss": [
+    {
+     "k": "g90",
+     "gu": 90,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g70",
+     "gu": 70,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g50",
+     "gu": 50,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g30",
+     "gu": 30,
+     "tol": 5,
+     "add": 0
+    },
+    {
+     "k": "g15",
+     "gu": 15,
+     "tol": 3,
+     "add": 0.1
+    },
+    {
+     "k": "g5",
+     "gu": 5,
+     "tol": 2,
+     "add": 0.2
+    }
+   ],
+   "hasGloss": true,
+   "extras": [
+    [
+     "grain",
+     "纹理号（Mold-Tech / VDI 3400）"
+    ],
+    [
+     "batch",
+     "批次间色差要求"
+    ]
+   ],
+   "signed": {
+    "by": "QE Team",
+    "date": "2026-11-26"
+   }
+  },
+  "textile": {
+   "label": "布料",
+   "en": "Textile",
+   "basis": "PANTONE FHI Cotton TCX（以 FHIP110A TPG 纸卡同号查找）",
+   "track": "textile",
+   "formula": "ΔE00",
+   "deBase": 1.3,
+   "light": [
+    "D65",
+    "TL84"
+   ],
+   "method": "原布剪样 ≥ 10×10 cm；D65 / 10° 测 ΔE；灰卡 ISO 105-A02 评级；不得仅用 TPG 纸卡终审",
+   "materials": [
+    [
+     "cotton",
+     "棉"
+    ],
+    [
+     "polyester",
+     "涤纶"
+    ],
+    [
+     "textilene",
+     "特斯林"
+    ],
+    [
+     "canvas",
+     "帆布"
+    ],
+    [
+     "acrylic",
+     "腈纶"
+    ],
+    [
+     "velvet",
+     "绒布"
+    ]
+   ],
+   "processes": [
+    [
+     "solutionDyed",
+     "原液着色",
+     0
+    ],
+    [
+     "yarnDyed",
+     "纱染",
+     0.1
+    ],
+    [
+     "pieceDyed",
+     "匹染",
+     0.2
+    ],
+    [
+     "pvcCoated",
+     "PVC 涂层",
+     0.1
+    ],
+    [
+     "printed",
+     "印花",
+     0.3
+    ]
+   ],
+   "finishes": [
+    [
+     "plainWeave",
+     "平纹",
+     0
+    ],
+    [
+     "twillWeave",
+     "斜纹",
+     0.1
+    ],
+    [
+     "linenWeave",
+     "麻纹",
+     0.2
+    ],
+    [
+     "jacquard",
+     "提花",
+     0.2
+    ],
+    [
+     "pile",
+     "绒面",
+     0.2
+    ],
+    [
+     "mesh",
+     "网布",
+     0.1
+    ]
+   ],
+   "gloss": [],
+   "hasGloss": false,
+   "extras": [
+    [
+     "fastLight",
+     "耐光色牢度（ISO 105-B02）"
+    ],
+    [
+     "fastRub",
+     "耐摩擦色牢度 干/湿（ISO 105-X12）"
+    ],
+    [
+     "fastWash",
+     "耐洗色牢度（ISO 105-C06）"
+    ]
+   ],
+   "signed": {
+    "by": "QE Team",
+    "date": "2026-11-26"
+   }
+  }
+ },
+ "updatedAt": "2026-11-26T00:00:00.000Z",
+ "effective": "2027-01-01"
+}

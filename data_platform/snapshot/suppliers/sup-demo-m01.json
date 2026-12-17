@@ -1,0 +1,93 @@
+{
+  "code": "SUP-M01",
+  "name": "示范金属喷涂供应商 / Demo Metal Coating Supplier",
+  "demo": true,
+  "source": "demo_seed",
+  "surveyStatus": "replied_codes",
+  "buyer": "采购对接 A / Buyer A",
+  "categories": [
+    "金属喷粉 / Powder-coated Metal"
+  ],
+  "contact": "Demo Contact A",
+  "note": "脱敏演示数据：展示硬质/金属喷涂 RAL 色卡映射结构。",
+  "items": [
+    {
+      "id": "demo-metal-cs-anthracite",
+      "source": "demo_seed",
+      "masterId": "cs-anthracite",
+      "hb": "CS-A06",
+      "nameZh": "煤灰色",
+      "nameEn": "Anthracite",
+      "type": "metal",
+      "system": "RAL",
+      "code": "7016",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-metal-cs-beige",
+      "source": "demo_seed",
+      "masterId": "cs-beige",
+      "hb": "CS-A15",
+      "nameZh": "米色",
+      "nameEn": "Beige",
+      "type": "metal",
+      "system": "RAL",
+      "code": "1015",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-metal-cs-brown",
+      "source": "demo_seed",
+      "masterId": "cs-brown",
+      "hb": "CS-A03",
+      "nameZh": "棕色",
+      "nameEn": "Brown",
+      "type": "metal",
+      "system": "RAL",
+      "code": "8017",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-metal-cs-green",
+      "source": "demo_seed",
+      "masterId": "cs-green",
+      "hb": "CS-A10",
+      "nameZh": "绿色",
+      "nameEn": "Green",
+      "type": "metal",
+      "system": "RAL",
+      "code": "6005",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-metal-cs-grey",
+      "source": "demo_seed",
+      "masterId": "cs-grey",
+      "hb": "CS-A04",
+      "nameZh": "灰色",
+      "nameEn": "Grey",
+      "type": "metal",
+      "system": "RAL",
+      "code": "7004",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    },
+    {
+      "id": "demo-metal-cs-light-green",
+      "source": "demo_seed",
+      "masterId": "cs-light-green",
+      "hb": "CS-B24",
+      "nameZh": "浅绿色",
+      "nameEn": "Light Green",
+      "type": "metal",
+      "system": "RAL",
+      "code": "6019",
+      "status": "approved",
+      "note": "脱敏示范色卡记录 / Sanitized demo entry"
+    }
+  ]
+}

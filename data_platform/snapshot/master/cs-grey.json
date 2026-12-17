@@ -1,0 +1,51 @@
+{
+ "hb": "CS-A04",
+ "nameZh": "灰色",
+ "nameEn": "Grey",
+ "family": "Grey",
+ "tier": "A",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "approved",
+ "refs": {
+  "hard": {
+   "system": "RAL",
+   "code": "7004",
+   "status": "confirmed",
+   "alt": [],
+   "source": "标准色卡映射 / Standard Reference",
+   "confirmedAt": "2026-11-27"
+  },
+  "coated": {
+   "system": "PMC",
+   "code": "Cool Gray 1",
+   "status": "candidate",
+   "alt": [
+    "Cool Gray 3"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  },
+  "uncoated": null,
+  "textile": {
+   "system": "TCX",
+   "code": "14-4103",
+   "status": "candidate",
+   "alt": [
+    "17-1230"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  }
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (24%)；Furniture > Outdoor Furniture (15%)；Furniture > Beds & Accessories (9%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#9EA0A1",
+ "hexNote": "",
+ "webHex": "#9EA0A1",
+ "webHexSource": "RAL 7004 · RAL Digital sRGB"
+}

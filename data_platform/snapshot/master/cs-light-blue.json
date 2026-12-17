@@ -1,0 +1,36 @@
+{
+ "hb": "CS-B23",
+ "nameZh": "浅蓝色",
+ "nameEn": "Light Blue",
+ "family": "Blue",
+ "tier": "B",
+ "source": "内部颜色标准 V1.0（脱敏示范库）",
+ "status": "candidate",
+ "refs": {
+  "hard": null,
+  "coated": {
+   "system": "PMC",
+   "code": "290",
+   "status": "candidate",
+   "alt": [
+    "311"
+   ],
+   "source": "标准色卡映射 / Standard Reference"
+  },
+  "uncoated": null,
+  "textile": null
+ },
+ "apps": [],
+ "sku": 0,
+ "skuPct": 0,
+ "topFac": "",
+ "topCat": "Home & Garden > Decor (56%)；Home & Garden > Linens & Bedding (36%)；Apparel & Accessories > Clothing (3%)",
+ "note": "",
+ "createdAt": "2026-11-25T00:00:00.000Z",
+ "updatedAt": "2026-12-14T07:46:47Z",
+ "history": [],
+ "hex": "#B9D9EB",
+ "hexNote": "参照色：屏幕示意，体现颜色特点，不是标准色卡",
+ "webHex": "#B9D9EB",
+ "webHexSource": "PANTONE 290 C · Pantone Connect sRGB"
+}
